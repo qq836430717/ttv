@@ -1193,8 +1193,6 @@ https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 group-title="地方台" tvg-name="CGTN Spanish (576p)",CGTN Spanish (576p)
 http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 group-title="地方台" tvg-name="CGTN Spanish (576p)",CGTN Spanish (576p)
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 group-title="地方台" tvg-name="Chaozhou Public Channel",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 group-title="地方台" tvg-name="Chifeng Comprehensive News Chanel",Chifeng Comprehensive News Chanel
@@ -1767,8 +1765,6 @@ http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 #EXTINF:-1 group-title="地方台" tvg-name="Yanbian Cinese Comprehensive Channel [Not 24/7]",Yanbian Cinese Comprehensive Channel [Not 24/7]
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 group-title="地方台" tvg-name="CCTV-4 America (576p)",CCTV-4 America (576p)
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 group-title="地方台" tvg-name="Xinjiang TV 5",Xinjiang TV 5
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方台" tvg-name="Xiamen Star TV China",Xiamen Star TV China
@@ -1785,6 +1781,10 @@ http://192.151.150.154/live/hnyl.m3u8
 http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 group-title="地方台" tvg-name="Guizhou TV (2160p)",Guizhou TV (2160p)
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1 group-title="地方台" tvg-name="Changsha News Channel",Changsha News Channel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 group-title="地方台" tvg-name="Hunan Politics & Law Channel",Hunan Politics & Law Channel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 group-title="地方台" tvg-name="CCTV2",CCTV2
 http://[2409:8087:5e00:24::11]:6060/200000001898/460000089800010211/
 #EXTINF:-1 group-title="地方台" tvg-name="CCTV2",CCTV2
